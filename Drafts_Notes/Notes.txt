@@ -1,0 +1,50 @@
+Extra info:
+
+In the energy market, a negative price means sellers (like power generators or oil/gas producers) pay buyers to take the energy instead of getting paid for it
+Cycle: A cycle occurs whenever the total amount of charge or discharge equals the battery's full capacity.
+
+My decisions to solve it:
+
+-My option is to go with greedy approach (A greedy algorithm is an algorithm which, at each step, makes the choice that is locally optimal, and subsequently does not reconsider past choices)
+
+-Each round must be calculated the currentPrice in the battery
+
+
+
+My draft algorith:
+
+ 
+  currentDate = initialDate
+  while currentDate<=finalDate
+     if not batteryIsOperation (No cycles left\ older than lifetime )
+       break
+	   
+     currentMwhPrice = getMwhPrice 
+	 currentStorage  = getcurrentStorage
+	 bestOption      = getBestOption 
+	 ComputeBestOption(bestOption) (have to take in account the costs , efficiency rates etc)
+	 
+	 currentDate=currentDate+interval (the interval must be in bestOption object)
+	 
+	 
+	
+
+Result info to be showed in the console:
+Start\End Date:
+Total number of days: 
+Total number of cycles:
+Remaining lifetime years:
+Remaining lifetime cycles:
+Storage Degradation:
+Current Storage Max Capacity:
+Current Storage: 
+Current MWH Price:
+Capex (1):
+Operational Costs(2):
+A-Fix/Ops Total Cost(1+2):
+Total energy bought (MWH):
+Total energy bought(£)(3):
+Total energy sold (MWH):
+Total energy sold(£)(4):
+B-Raw Profit (4-3):
+Net Profit (B-A):
